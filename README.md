@@ -1,3 +1,5 @@
+![NO SIGNAL preliminary round](poster.jpg)
+
 # NO SIGNAL — Preliminary Round
 
 Local game used for the preliminary round of **NO SIGNAL**, a contest held by the Artificial Intelligence Scientific Association of Farabi Campus, University of Tehran, at the Faculty of Engineering.
