@@ -2,7 +2,7 @@
 
 # NO SIGNAL — Preliminary Round
 
-Local game used for the preliminary round of **NO SIGNAL**, a contest held by the Artificial Intelligence Scientific Association of Farabi Campus, University of Tehran, at the Faculty of Engineering.
+Local game used for the preliminary round of **NO SIGNAL**, a contest held by the Artificial Intelligence Scientific Association, College of Farabi, University of Tehran, at the Faculty of Engineering.
 
 Teams of three students — any major, no programming required — get everyday words across without saying them outright. A word shows up inside a fake code editor; the team describes it, and the player at the keyboard types it before the timer runs out. This round was on Monday, 26 Mehr 1405, from 12:30 to 14:00, on the upper floor of the Faculty of Engineering. The top eight teams went on to a head-to-head final.
 
